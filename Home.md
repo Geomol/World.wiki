@@ -1,1 +1,1 @@
-Welcome to the World Wiki!
+The World Programming Language - [http://world-lang.org](http://world-lang.org)
