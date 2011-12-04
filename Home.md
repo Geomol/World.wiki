@@ -1,1 +1,1 @@
-Welcome to the World wiki!
+Welcome to the World Wiki!
