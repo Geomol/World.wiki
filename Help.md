@@ -1,12 +1,12 @@
-## Summary
+### Summary
 Prints information about words and values.
 
-## Usage
+### Usage
 help word
 
-## Arguments
+### Arguments
 word
 
-## Description
+### Description
 
-## See also
+### See also
