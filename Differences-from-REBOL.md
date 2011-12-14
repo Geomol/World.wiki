@@ -12,4 +12,4 @@ try is not defined.
 
 ## kwatz!
 
-World can load nearly anything, enabling block parsing of most of the world's datasets.
+World can load nearly anything, enabling block parsing of nearly any dataset.
