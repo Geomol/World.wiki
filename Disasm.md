@@ -29,4 +29,5 @@ w> disasm code
 w> do code
 == 3
 ```
+
 World code blocks are reduced to VM instructions on-demand.  The first call to disasm failed as the value of code was a simple block! datum.  After compile (or do, on-demand), disasm has VM instructions to decode.
