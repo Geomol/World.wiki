@@ -10,6 +10,6 @@ set does not have the /any refinement.
 
 try is not defined.
 
-## kwatz!
+## KWATZ!
 
 World can load nearly anything, enabling block parsing of nearly any dataset.
