@@ -9,7 +9,7 @@
     code -- [function! block!]
 
 ### Example
-```
+```rebol
 w> code: [a: 1 b: 2 a + b]
 == [a: 1 b: 2 a + b]
 w> compile code
