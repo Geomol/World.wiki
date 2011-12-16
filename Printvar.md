@@ -1,12 +1,13 @@
 ### Usage:
-    ?? 'name
+?? 'name
 
 ### Description:
-    Prints a variable name followed by its molded value. (debugging)
-    ?? is a function!
+Prints a variable name followed by its molded value. (debugging)
+
+?? is a function!
 
 ### Arguments:
-    name -- [any-type!]
+name -- [any-type!]
 
 ### Examples
 ```
