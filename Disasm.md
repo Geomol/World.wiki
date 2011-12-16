@@ -1,12 +1,12 @@
 ### Usage
-    disasm code
+disasm code
 
 ### Description
-    Translates a compiled function or block into assembly language.
-    disasm is a function!
+Translates a compiled function or block into assembly language.
+disasm is a function!
 
 ### Arguments
-    code -- [function! block!]
+code -- [function! block!]
 
 ### Example
 ```rebol
