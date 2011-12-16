@@ -6,5 +6,5 @@
 * [Trace](https://github.com/Geomol/World/wiki/Trace)
 * [License](https://github.com/Geomol/World/wiki/License)
 * [Probe](https://github.com/Geomol/World/wiki/Probe)
-* [??](https://github.com/Geomol/World/wiki/??)
+* [??](https://github.com/Geomol/World/wiki/printvar)
 * [Comment](https://github.com/Geomol/World/wiki/Comment)
