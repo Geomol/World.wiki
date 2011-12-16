@@ -1,12 +1,12 @@
 ### Usage
-    source 'word
+source 'word
 
 ### Description
-    Prints the source code for a word.
-    source is a function!
+Prints the source code for a word.
+source is a function!
 
 ### Arguments
-    word -- [word!]
+word -- [word!]
 
 ### Examples
 ```rebol
