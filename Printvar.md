@@ -30,6 +30,6 @@ source: func [
 ```
 
 ### Related
-* [Help]
-* [Mold]
-* [Probe]
+* [Help](https://github.com/Geomol/World/wiki/Help)
+* [Mold](https://github.com/Geomol/World/wiki/Mold)
+* [Probe](https://github.com/Geomol/World/wiki/Probe)
