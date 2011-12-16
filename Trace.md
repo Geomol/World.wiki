@@ -3,7 +3,8 @@ trace mode
 
 ### Description
 Control evaluation tracing.
-trace is a function!
+
+_trace is a function!_
 
 ### Arguments
 mode -- [logic!]
