@@ -1,12 +1,12 @@
 ### Usage
-    trace mode
+trace mode
 
 ### Description
-    Control evaluation tracing.
-    trace is a function!
+Control evaluation tracing.
+trace is a function!
 
 ### Arguments
-    mode -- [logic!]
+mode -- [logic!]
 
 ### Examples
 ```rebol
