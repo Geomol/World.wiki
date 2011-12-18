@@ -1,11 +1,11 @@
 ## Help functions
 
 * [? or help](https://github.com/Geomol/World/wiki/Help)
-* [Source](https://github.com/Geomol/World/wiki/Source)
+* [Comment](https://github.com/Geomol/World/wiki/Comment)
 * [Disasm](https://github.com/Geomol/World/wiki/Disasm)
-* [Trace](https://github.com/Geomol/World/wiki/Trace)
+* [Dump-obj](https://github.com/Geomol/World/wiki/Dump-obj)
 * [License](https://github.com/Geomol/World/wiki/License)
 * [Probe](https://github.com/Geomol/World/wiki/Probe)
+* [Source](https://github.com/Geomol/World/wiki/Source)
+* [Trace](https://github.com/Geomol/World/wiki/Trace)
 * [??](https://github.com/Geomol/World/wiki/printvar)
-* [Comment](https://github.com/Geomol/World/wiki/Comment)
-* [Dump-obj](https://github.com/Geomol/World/wiki/Dump-obj)
