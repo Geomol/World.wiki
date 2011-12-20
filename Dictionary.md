@@ -10,7 +10,7 @@
 [Source](https://github.com/Geomol/World/wiki/Source)   
 [Trace](https://github.com/Geomol/World/wiki/Trace)   
 
-## Control functions
+## Control functions (pages below a work in progress)
 
 [All](https://github.com/Geomol/World/wiki/All)  
 [Any](https://github.com/Geomol/World/wiki/Any)  
