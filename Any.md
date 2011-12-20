@@ -12,6 +12,6 @@ block -- Block of expressions [block!]
 ### Examples
 ```
 any [false false 1]
-any [false true not-evaluated]
+any [false true i-have-side-effects]
 ```
-The function not-evaluated is not evaluated during processing of the any block.
+The function i-have-side-effects is not evaluated during processing of the any block.
