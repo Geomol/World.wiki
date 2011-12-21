@@ -11,7 +11,7 @@ source -- [function! block!]
 
 ### Refinements
 /at -- Choose a context for compilation  
-  context -- Reference to the target context [context! word! block!]  
+&nbsp;&nbsp;context -- Reference to the target context [context! word! block!]  
 /reset -- Reset the compile state
 
 ### Related
