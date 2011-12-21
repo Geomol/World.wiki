@@ -18,7 +18,7 @@ context -- Reference to the target context [context! word! block!]
 compiled? disasm
 
 ### Examples
-```
+```rebol
 w> c: [a: 2 b: 20 a + b]
 == [a: 2 b: 20 a + b]
 w> disasm c
