@@ -15,7 +15,7 @@ context -- Reference to the target context [context! word! block!]
 /reset -- Reset the compile state
 
 ### Related
-compiled? disasm
+[Compiled?](https://github.com/Geomol/World/wiki/Compiledq), [Disasm](https://github.com/Geomol/World/wiki/Disasm)
 
 ### Examples
 ```rebol
