@@ -19,4 +19,8 @@ w> either tested ["I'm tested"] ["I'm not tested"]
 == "I'm tested"
 w> print either tested ["I'm tested"] ["I'm not tested"]
 I'm tested
+w> tested: not tested
+== false
+w> print either tested ["I'm tested"] ["I'm not tested"]
+I'm not tested
 ```
