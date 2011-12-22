@@ -15,7 +15,7 @@
 [Any](https://github.com/Geomol/World/wiki/Any)  
 [Call](https://github.com/Geomol/World/wiki/Call)  
 [Compile](https://github.com/Geomol/World/wiki/Compile)  
-[Compiled?](https://github.com/Geomol/World/wiki/Compiledq)  
+[Compiled?](https://github.com/Geomol/World/wiki/Compiled%3F)  
 [Context](https://github.com/Geomol/World/wiki/Context)  
 [Do](https://github.com/Geomol/World/wiki/Do)  
 [Does](https://github.com/Geomol/World/wiki/Does)  
