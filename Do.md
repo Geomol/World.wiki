@@ -26,4 +26,4 @@ w> do a
 ** Script error: a has no value
 ** Near: do a
 ```
-In this example **a** was not defined.
+In this example **a** was not defined and **.** *(dot)* is the hello to World function.
