@@ -29,9 +29,10 @@ w> c/c
 w> do c/c
 2
 ```
+The context **c** includes two named items, *a* and *c*.  Accessed by name from the top level as **c/a** and **c/c**.  
 ```
 w> a
 ** Script error: a has no value
 ** Near: a
 ```
-a is defined inside the context c, not exposed to the top level
+*a* is defined inside the context **c**, and in this example, is not exposed to the top level.
