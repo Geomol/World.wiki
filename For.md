@@ -17,7 +17,7 @@ body -- Block to evaluate each time [block!]
 throw
 
 ### Examples
-```
+```rebol
 w> for i 1 10 2 [print i]
 1
 3
