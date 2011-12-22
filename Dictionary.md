@@ -20,7 +20,6 @@
 [Do](https://github.com/Geomol/World/wiki/Do)  
 [Does](https://github.com/Geomol/World/wiki/Does)  
 [Either](https://github.com/Geomol/World/wiki/Either)  
-[Else](https://github.com/Geomol/World/wiki/Else)  
 [Exit](https://github.com/Geomol/World/wiki/Exit)  
 [For](https://github.com/Geomol/World/wiki/For)  
 [Foreach](https://github.com/Geomol/World/wiki/Foreach)  
