@@ -23,4 +23,8 @@ w> append code [b + a]
 == [a: 1 b: 2 a + b b + a]
 w> compiled? code
 == false
+w> do code
+== 3
+w> compiled? code
+== true
 ```
