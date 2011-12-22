@@ -26,4 +26,4 @@ w> do a
 ** Script error: a has no value
 ** Near: do a
 ```
-In this example **a** was not defined.  The disk file *example.w* contains a single character, and **.** *(dot)* is the hello to World function.
+In this example **a** was not defined.  The disk file *example.w* contains a single period character, and **.** *(or dot)* is the hello to World function.
