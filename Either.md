@@ -21,6 +21,6 @@ w> print either zero? num and 1 ["Even"] ["Odd"]
 Odd
 w> num: 50
 == 50
-w> print either zero? num and 1 ["Even"] ["Odd"]
-Even
+w> print [num "is" either zero? num and 1 ["Even"] ["Odd"]]
+50 is Even
 ```
