@@ -13,14 +13,14 @@ false-block -- [block!]
 
 ### Examples
 ```
-w> tested: true     
-== true
-w> either tested ["I'm tested"] ["I'm not tested"] 
-== "I'm tested"
-w> print either tested ["I'm tested"] ["I'm not tested"]
-I'm tested
-w> tested: not tested
-== false
-w> print either tested ["I'm tested"] ["I'm not tested"]
-I'm not tested
+w> num: 5     
+== 5
+w> either zero? num and 1 ["Even"] ["Odd"]
+== "Odd"
+w> print either zero? num and 1 ["Even"] ["Odd"]
+Odd
+w> num: 50
+== 50
+w> print either zero? num and 1 ["Even"] ["Odd"]
+Even
 ```
