@@ -48,4 +48,4 @@ Does not have the /any refinement, as any value can be set by default, also of t
 
 ## KWATZ!
 
-World can load nearly anything, enabling block parsing of nearly any dataset.
+World can load anything, enabling block parsing of any dataset.
