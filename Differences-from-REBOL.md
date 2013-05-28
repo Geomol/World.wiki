@@ -6,6 +6,10 @@ Returns the current position of the series. In REBOL, the head is returned.
 
 In World, blocks and functions are bound to contexts. In REBOL, words are bound.
 
+##comment
+
+In World, comment and its argument is treated, as if they were not there in the source. So it's possible to have comments at the end of functions and still have the function return a value.
+
 ##context!
 
 Objects are called contexts in World.
