@@ -50,6 +50,18 @@ Decimals are called reals in World.
 
 Does not have the /any refinement, as any value can be set by default, also of type unset! And set sets a word at the parent context in World, where it's the local context in REBOL. Use set/local to do this in World.
 
+##switch
+
+In World, datatypes are equal to words with the default datatype spelling.
+
+w> equal? integer! 'integer! == true
+
+This makes it possible to have SWITCH statements like:
+
+w> switch type? 1 [integer! [print "it's an integer!"]] it's an integer!
+
+In Rebol, you would need to either reduce the block or use TYPE?/WORD.
+
 ## KWATZ!
 
 World can load anything, enabling block parsing of any dataset.
