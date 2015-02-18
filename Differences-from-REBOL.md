@@ -62,7 +62,7 @@ This makes it possible to have SWITCH statements like:
     w> switch type? 1 [integer! [print "it's an integer!"]]
     it's an integer!
 
-In Rebol, you would need to either reduce the block or use TYPE?/WORD.
+In Rebol, you would need to either REDUCE the block or use TYPE?/WORD.
 
 ## KWATZ!
 
