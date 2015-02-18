@@ -55,7 +55,7 @@ Does not have the /any refinement, as any value can be set by default, also of t
 In World, datatypes are equal to words with the default datatype spelling.
 
     w> equal? integer! 'integer!
-    == true`
+    == true
 
 This makes it possible to have SWITCH statements like:
 
