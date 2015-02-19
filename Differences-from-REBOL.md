@@ -30,7 +30,7 @@ Checks the whole series from head, if it's empty.
 
 Returns the current position of the series. In REBOL, the position after the insert is returned.
 
-## make
+##make
 
 Always take two arguments.
 
@@ -46,9 +46,13 @@ Returns a context, like query does in R3. Query works differently in R2.
 
 Decimals are called reals in World.
 
-## set
+##set
 
 Does not have the /any refinement, as any value can be set by default, also of type unset! And set sets a word at the parent context in World, where it's the local context in REBOL. Use set/local to do this in World.
+
+##shift
+
+Default is shifting left for increased values, while in REBOL default is shifting right for decreased values.
 
 ##switch
 
